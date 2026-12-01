@@ -692,6 +692,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0887-super-egg-drop](https://github.com/anujpurohit0501/Leetcode_cpp/tree/master/0887-super-egg-drop) |
 | [0920-number-of-music-playlists](https://github.com/anujpurohit0501/Leetcode_cpp/tree/master/0920-number-of-music-playlists) |
 | [0973-k-closest-points-to-origin](https://github.com/anujpurohit0501/Leetcode_cpp/tree/master/0973-k-closest-points-to-origin) |
+| [1201-ugly-number-iii](https://github.com/anujpurohit0501/Leetcode_cpp/tree/master/1201-ugly-number-iii) |
 | [1248-count-number-of-nice-subarrays](https://github.com/anujpurohit0501/Leetcode_cpp/tree/master/1248-count-number-of-nice-subarrays) |
 | [1250-check-if-it-is-a-good-array](https://github.com/anujpurohit0501/Leetcode_cpp/tree/master/1250-check-if-it-is-a-good-array) |
 | [1352-product-of-the-last-k-numbers](https://github.com/anujpurohit0501/Leetcode_cpp/tree/master/1352-product-of-the-last-k-numbers) |
@@ -772,6 +773,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0878-nth-magical-number](https://github.com/anujpurohit0501/Leetcode_cpp/tree/master/0878-nth-magical-number) |
 | [0887-super-egg-drop](https://github.com/anujpurohit0501/Leetcode_cpp/tree/master/0887-super-egg-drop) |
 | [1044-longest-duplicate-substring](https://github.com/anujpurohit0501/Leetcode_cpp/tree/master/1044-longest-duplicate-substring) |
+| [1201-ugly-number-iii](https://github.com/anujpurohit0501/Leetcode_cpp/tree/master/1201-ugly-number-iii) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/anujpurohit0501/Leetcode_cpp/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1954-minimum-garden-perimeter-to-collect-enough-apples](https://github.com/anujpurohit0501/Leetcode_cpp/tree/master/1954-minimum-garden-perimeter-to-collect-enough-apples) |
 | [2055-plates-between-candles](https://github.com/anujpurohit0501/Leetcode_cpp/tree/master/2055-plates-between-candles) |
@@ -812,6 +814,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Number Theory
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/anujpurohit0501/Leetcode_cpp/tree/master/1201-ugly-number-iii) |
 | [1250-check-if-it-is-a-good-array](https://github.com/anujpurohit0501/Leetcode_cpp/tree/master/1250-check-if-it-is-a-good-array) |
 | [2183-count-array-pairs-divisible-by-k](https://github.com/anujpurohit0501/Leetcode_cpp/tree/master/2183-count-array-pairs-divisible-by-k) |
 | [2197-replace-non-coprime-numbers-in-array](https://github.com/anujpurohit0501/Leetcode_cpp/tree/master/2197-replace-non-coprime-numbers-in-array) |
@@ -973,12 +976,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0878-nth-magical-number](https://github.com/anujpurohit0501/Leetcode_cpp/tree/master/0878-nth-magical-number) |
+| [1201-ugly-number-iii](https://github.com/anujpurohit0501/Leetcode_cpp/tree/master/1201-ugly-number-iii) |
 | [2197-replace-non-coprime-numbers-in-array](https://github.com/anujpurohit0501/Leetcode_cpp/tree/master/2197-replace-non-coprime-numbers-in-array) |
 | [2513-minimize-the-maximum-of-two-arrays](https://github.com/anujpurohit0501/Leetcode_cpp/tree/master/2513-minimize-the-maximum-of-two-arrays) |
 ## Inclusion-Exclusion Principle
 |  |
 | ------- |
 | [0878-nth-magical-number](https://github.com/anujpurohit0501/Leetcode_cpp/tree/master/0878-nth-magical-number) |
+| [1201-ugly-number-iii](https://github.com/anujpurohit0501/Leetcode_cpp/tree/master/1201-ugly-number-iii) |
 | [2513-minimize-the-maximum-of-two-arrays](https://github.com/anujpurohit0501/Leetcode_cpp/tree/master/2513-minimize-the-maximum-of-two-arrays) |
 ## Knapsack Problem
 |  |
@@ -1048,6 +1053,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0062-unique-paths](https://github.com/anujpurohit0501/Leetcode_cpp/tree/master/0062-unique-paths) |
 | [0920-number-of-music-playlists](https://github.com/anujpurohit0501/Leetcode_cpp/tree/master/0920-number-of-music-playlists) |
+| [1201-ugly-number-iii](https://github.com/anujpurohit0501/Leetcode_cpp/tree/master/1201-ugly-number-iii) |
 | [2221-find-triangular-sum-of-an-array](https://github.com/anujpurohit0501/Leetcode_cpp/tree/master/2221-find-triangular-sum-of-an-array) |
 | [3577-count-the-number-of-computer-unlocking-permutations](https://github.com/anujpurohit0501/Leetcode_cpp/tree/master/3577-count-the-number-of-computer-unlocking-permutations) |
 ## Minimax
@@ -1123,6 +1129,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greatest Common Divisor
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/anujpurohit0501/Leetcode_cpp/tree/master/1201-ugly-number-iii) |
 | [2197-replace-non-coprime-numbers-in-array](https://github.com/anujpurohit0501/Leetcode_cpp/tree/master/2197-replace-non-coprime-numbers-in-array) |
 ## Graph Theory
 |  |
@@ -1190,4 +1197,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1044-longest-duplicate-substring](https://github.com/anujpurohit0501/Leetcode_cpp/tree/master/1044-longest-duplicate-substring) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/anujpurohit0501/Leetcode_cpp/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
