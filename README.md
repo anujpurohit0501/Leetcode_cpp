@@ -1093,6 +1093,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/anujpurohit0501/Leetcode_cpp/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/anujpurohit0501/Leetcode_cpp/tree/master/0547-number-of-provinces) |
 | [1971-find-if-path-exists-in-graph](https://github.com/anujpurohit0501/Leetcode_cpp/tree/master/1971-find-if-path-exists-in-graph) |
+| [2076-process-restricted-friend-requests](https://github.com/anujpurohit0501/Leetcode_cpp/tree/master/2076-process-restricted-friend-requests) |
 ## Queue
 |  |
 | ------- |
@@ -1136,6 +1137,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0547-number-of-provinces](https://github.com/anujpurohit0501/Leetcode_cpp/tree/master/0547-number-of-provinces) |
 | [1971-find-if-path-exists-in-graph](https://github.com/anujpurohit0501/Leetcode_cpp/tree/master/1971-find-if-path-exists-in-graph) |
+| [2076-process-restricted-friend-requests](https://github.com/anujpurohit0501/Leetcode_cpp/tree/master/2076-process-restricted-friend-requests) |
 | [4046-minimum-cost-path-with-at-most-k-turns](https://github.com/anujpurohit0501/Leetcode_cpp/tree/master/4046-minimum-cost-path-with-at-most-k-turns) |
 ## Ordered Set
 |  |
