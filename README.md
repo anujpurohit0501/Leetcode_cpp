@@ -958,6 +958,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0547-number-of-provinces](https://github.com/anujpurohit0501/Leetcode_cpp/tree/master/0547-number-of-provinces) |
 | [0684-redundant-connection](https://github.com/anujpurohit0501/Leetcode_cpp/tree/master/0684-redundant-connection) |
 | [1306-jump-game-iii](https://github.com/anujpurohit0501/Leetcode_cpp/tree/master/1306-jump-game-iii) |
+| [1319-number-of-operations-to-make-network-connected](https://github.com/anujpurohit0501/Leetcode_cpp/tree/master/1319-number-of-operations-to-make-network-connected) |
 | [1971-find-if-path-exists-in-graph](https://github.com/anujpurohit0501/Leetcode_cpp/tree/master/1971-find-if-path-exists-in-graph) |
 ## Binary Tree
 |  |
@@ -1022,6 +1023,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0684-redundant-connection](https://github.com/anujpurohit0501/Leetcode_cpp/tree/master/0684-redundant-connection) |
 | [0994-rotting-oranges](https://github.com/anujpurohit0501/Leetcode_cpp/tree/master/0994-rotting-oranges) |
 | [1306-jump-game-iii](https://github.com/anujpurohit0501/Leetcode_cpp/tree/master/1306-jump-game-iii) |
+| [1319-number-of-operations-to-make-network-connected](https://github.com/anujpurohit0501/Leetcode_cpp/tree/master/1319-number-of-operations-to-make-network-connected) |
 | [1765-map-of-highest-peak](https://github.com/anujpurohit0501/Leetcode_cpp/tree/master/1765-map-of-highest-peak) |
 | [1971-find-if-path-exists-in-graph](https://github.com/anujpurohit0501/Leetcode_cpp/tree/master/1971-find-if-path-exists-in-graph) |
 ## Complete Knapsack
@@ -1095,6 +1097,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/anujpurohit0501/Leetcode_cpp/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/anujpurohit0501/Leetcode_cpp/tree/master/0547-number-of-provinces) |
 | [0684-redundant-connection](https://github.com/anujpurohit0501/Leetcode_cpp/tree/master/0684-redundant-connection) |
+| [1319-number-of-operations-to-make-network-connected](https://github.com/anujpurohit0501/Leetcode_cpp/tree/master/1319-number-of-operations-to-make-network-connected) |
 | [1971-find-if-path-exists-in-graph](https://github.com/anujpurohit0501/Leetcode_cpp/tree/master/1971-find-if-path-exists-in-graph) |
 | [2076-process-restricted-friend-requests](https://github.com/anujpurohit0501/Leetcode_cpp/tree/master/2076-process-restricted-friend-requests) |
 ## Queue
@@ -1140,6 +1143,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0547-number-of-provinces](https://github.com/anujpurohit0501/Leetcode_cpp/tree/master/0547-number-of-provinces) |
 | [0684-redundant-connection](https://github.com/anujpurohit0501/Leetcode_cpp/tree/master/0684-redundant-connection) |
+| [1319-number-of-operations-to-make-network-connected](https://github.com/anujpurohit0501/Leetcode_cpp/tree/master/1319-number-of-operations-to-make-network-connected) |
 | [1971-find-if-path-exists-in-graph](https://github.com/anujpurohit0501/Leetcode_cpp/tree/master/1971-find-if-path-exists-in-graph) |
 | [2076-process-restricted-friend-requests](https://github.com/anujpurohit0501/Leetcode_cpp/tree/master/2076-process-restricted-friend-requests) |
 | [4046-minimum-cost-path-with-at-most-k-turns](https://github.com/anujpurohit0501/Leetcode_cpp/tree/master/4046-minimum-cost-path-with-at-most-k-turns) |
