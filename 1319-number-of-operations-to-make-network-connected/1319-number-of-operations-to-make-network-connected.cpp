@@ -8,10 +8,11 @@ int find(int x){
     int pu=find(u),pv=find(v);
     if(pv==pu)return ;
     if(size[pu]<size[pv])swap(pv,pu);
-    parent[pv]=pu;
+    parent[pv]=parent[u];
     size[pu]+=size[pv];
 }
     int makeConnected(int n, vector<vector<int>>& nums) {
+        if(nums.size()+1<n)return -1;
         parent.resize(n);size.resize(n);
         for(int i=0;i<n;i++)parent[i]=i;
         int a=0;
@@ -26,8 +27,7 @@ int find(int x){
         int b=0;
         for(int i=0;i<parent.size();i++){
             if(find(i)==i)b++;
-        }
-        if(a>=b-1)return b-1;
-        return -1;
+        }return b-1;
+        
     }
 };
