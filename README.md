@@ -358,6 +358,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/anujpurohit0501/Leetcode_cpp/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/anujpurohit0501/Leetcode_cpp/tree/master/3876-construct-uniform-parity-array-ii) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/anujpurohit0501/Leetcode_cpp/tree/master/3882-minimum-xor-path-in-a-grid) |
+| [3891-minimum-increase-to-maximize-special-indices](https://github.com/anujpurohit0501/Leetcode_cpp/tree/master/3891-minimum-increase-to-maximize-special-indices) |
 | [3903-smallest-stable-index-i](https://github.com/anujpurohit0501/Leetcode_cpp/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/anujpurohit0501/Leetcode_cpp/tree/master/3904-smallest-stable-index-ii) |
 | [3934-smallest-unique-subarray](https://github.com/anujpurohit0501/Leetcode_cpp/tree/master/3934-smallest-unique-subarray) |
@@ -483,6 +484,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3693-climbing-stairs-ii](https://github.com/anujpurohit0501/Leetcode_cpp/tree/master/3693-climbing-stairs-ii) |
 | [3840-house-robber-v](https://github.com/anujpurohit0501/Leetcode_cpp/tree/master/3840-house-robber-v) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/anujpurohit0501/Leetcode_cpp/tree/master/3882-minimum-xor-path-in-a-grid) |
+| [3891-minimum-increase-to-maximize-special-indices](https://github.com/anujpurohit0501/Leetcode_cpp/tree/master/3891-minimum-increase-to-maximize-special-indices) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/anujpurohit0501/Leetcode_cpp/tree/master/3946-maximum-number-of-items-from-sale-i) |
 ## Monotonic Stack
 |  |
@@ -613,6 +615,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3355-zero-array-transformation-i](https://github.com/anujpurohit0501/Leetcode_cpp/tree/master/3355-zero-array-transformation-i) |
 | [3694-distinct-points-reachable-after-substring-removal](https://github.com/anujpurohit0501/Leetcode_cpp/tree/master/3694-distinct-points-reachable-after-substring-removal) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/anujpurohit0501/Leetcode_cpp/tree/master/3737-count-subarrays-with-majority-element-i) |
+| [3891-minimum-increase-to-maximize-special-indices](https://github.com/anujpurohit0501/Leetcode_cpp/tree/master/3891-minimum-increase-to-maximize-special-indices) |
 | [3903-smallest-stable-index-i](https://github.com/anujpurohit0501/Leetcode_cpp/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/anujpurohit0501/Leetcode_cpp/tree/master/3904-smallest-stable-index-ii) |
 ## Greedy
@@ -666,6 +669,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/anujpurohit0501/Leetcode_cpp/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3776-minimum-moves-to-balance-circular-array](https://github.com/anujpurohit0501/Leetcode_cpp/tree/master/3776-minimum-moves-to-balance-circular-array) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/anujpurohit0501/Leetcode_cpp/tree/master/3789-minimum-cost-to-acquire-required-items) |
+| [3891-minimum-increase-to-maximize-special-indices](https://github.com/anujpurohit0501/Leetcode_cpp/tree/master/3891-minimum-increase-to-maximize-special-indices) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/anujpurohit0501/Leetcode_cpp/tree/master/3946-maximum-number-of-items-from-sale-i) |
 ## Counting Sort
 |  |
