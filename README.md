@@ -235,6 +235,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0621-task-scheduler](https://github.com/anujpurohit0501/Leetcode_cpp/tree/master/0621-task-scheduler) |
 | [0646-maximum-length-of-pair-chain](https://github.com/anujpurohit0501/Leetcode_cpp/tree/master/0646-maximum-length-of-pair-chain) |
 | [0665-non-decreasing-array](https://github.com/anujpurohit0501/Leetcode_cpp/tree/master/0665-non-decreasing-array) |
+| [0695-max-area-of-island](https://github.com/anujpurohit0501/Leetcode_cpp/tree/master/0695-max-area-of-island) |
 | [0713-subarray-product-less-than-k](https://github.com/anujpurohit0501/Leetcode_cpp/tree/master/0713-subarray-product-less-than-k) |
 | [0719-find-k-th-smallest-pair-distance](https://github.com/anujpurohit0501/Leetcode_cpp/tree/master/0719-find-k-th-smallest-pair-distance) |
 | [0739-daily-temperatures](https://github.com/anujpurohit0501/Leetcode_cpp/tree/master/0739-daily-temperatures) |
@@ -810,6 +811,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0221-maximal-square](https://github.com/anujpurohit0501/Leetcode_cpp/tree/master/0221-maximal-square) |
 | [0463-island-perimeter](https://github.com/anujpurohit0501/Leetcode_cpp/tree/master/0463-island-perimeter) |
 | [0542-01-matrix](https://github.com/anujpurohit0501/Leetcode_cpp/tree/master/0542-01-matrix) |
+| [0695-max-area-of-island](https://github.com/anujpurohit0501/Leetcode_cpp/tree/master/0695-max-area-of-island) |
 | [0835-image-overlap](https://github.com/anujpurohit0501/Leetcode_cpp/tree/master/0835-image-overlap) |
 | [0867-transpose-matrix](https://github.com/anujpurohit0501/Leetcode_cpp/tree/master/0867-transpose-matrix) |
 | [0931-minimum-falling-path-sum](https://github.com/anujpurohit0501/Leetcode_cpp/tree/master/0931-minimum-falling-path-sum) |
@@ -971,6 +973,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0463-island-perimeter](https://github.com/anujpurohit0501/Leetcode_cpp/tree/master/0463-island-perimeter) |
 | [0547-number-of-provinces](https://github.com/anujpurohit0501/Leetcode_cpp/tree/master/0547-number-of-provinces) |
 | [0684-redundant-connection](https://github.com/anujpurohit0501/Leetcode_cpp/tree/master/0684-redundant-connection) |
+| [0695-max-area-of-island](https://github.com/anujpurohit0501/Leetcode_cpp/tree/master/0695-max-area-of-island) |
 | [1306-jump-game-iii](https://github.com/anujpurohit0501/Leetcode_cpp/tree/master/1306-jump-game-iii) |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/anujpurohit0501/Leetcode_cpp/tree/master/1319-number-of-operations-to-make-network-connected) |
 | [1971-find-if-path-exists-in-graph](https://github.com/anujpurohit0501/Leetcode_cpp/tree/master/1971-find-if-path-exists-in-graph) |
@@ -1035,6 +1038,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0542-01-matrix](https://github.com/anujpurohit0501/Leetcode_cpp/tree/master/0542-01-matrix) |
 | [0547-number-of-provinces](https://github.com/anujpurohit0501/Leetcode_cpp/tree/master/0547-number-of-provinces) |
 | [0684-redundant-connection](https://github.com/anujpurohit0501/Leetcode_cpp/tree/master/0684-redundant-connection) |
+| [0695-max-area-of-island](https://github.com/anujpurohit0501/Leetcode_cpp/tree/master/0695-max-area-of-island) |
 | [0994-rotting-oranges](https://github.com/anujpurohit0501/Leetcode_cpp/tree/master/0994-rotting-oranges) |
 | [1306-jump-game-iii](https://github.com/anujpurohit0501/Leetcode_cpp/tree/master/1306-jump-game-iii) |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/anujpurohit0501/Leetcode_cpp/tree/master/1319-number-of-operations-to-make-network-connected) |
@@ -1111,6 +1115,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/anujpurohit0501/Leetcode_cpp/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/anujpurohit0501/Leetcode_cpp/tree/master/0547-number-of-provinces) |
 | [0684-redundant-connection](https://github.com/anujpurohit0501/Leetcode_cpp/tree/master/0684-redundant-connection) |
+| [0695-max-area-of-island](https://github.com/anujpurohit0501/Leetcode_cpp/tree/master/0695-max-area-of-island) |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/anujpurohit0501/Leetcode_cpp/tree/master/1319-number-of-operations-to-make-network-connected) |
 | [1971-find-if-path-exists-in-graph](https://github.com/anujpurohit0501/Leetcode_cpp/tree/master/1971-find-if-path-exists-in-graph) |
 | [2076-process-restricted-friend-requests](https://github.com/anujpurohit0501/Leetcode_cpp/tree/master/2076-process-restricted-friend-requests) |
