@@ -4,12 +4,11 @@ vector<pair<int,int>>p{{0,1},{0,-1},{1,0},{-1,0}};
 vector<vector<int>>grid;
 int f(int i,int j){
     int n=grid.size(),m=grid[0].size();
-    if(i<0||i>=n||j<0||j>=m||grid[i][j]==0)return 0;
     int c=1;
     grid[i][j]=0;
     for(auto &k:p){
         int ii=i+k.first,jj=j+k.second;
-        c+=f(ii,jj);
+        if(ii>=0&&ii<=n-1&&jj>=0&&jj<=m-1&&grid[ii][jj]==1)c+=f(ii,jj);
     }
     return c;
 }
