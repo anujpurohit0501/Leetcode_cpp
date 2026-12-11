@@ -191,6 +191,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0078-subsets](https://github.com/anujpurohit0501/Leetcode_cpp/tree/master/0078-subsets) |
 | [0084-largest-rectangle-in-histogram](https://github.com/anujpurohit0501/Leetcode_cpp/tree/master/0084-largest-rectangle-in-histogram) |
 | [0118-pascals-triangle](https://github.com/anujpurohit0501/Leetcode_cpp/tree/master/0118-pascals-triangle) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/anujpurohit0501/Leetcode_cpp/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0128-longest-consecutive-sequence](https://github.com/anujpurohit0501/Leetcode_cpp/tree/master/0128-longest-consecutive-sequence) |
 | [0136-single-number](https://github.com/anujpurohit0501/Leetcode_cpp/tree/master/0136-single-number) |
 | [0139-word-break](https://github.com/anujpurohit0501/Leetcode_cpp/tree/master/0139-word-break) |
@@ -427,6 +428,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0097-interleaving-string](https://github.com/anujpurohit0501/Leetcode_cpp/tree/master/0097-interleaving-string) |
 | [0115-distinct-subsequences](https://github.com/anujpurohit0501/Leetcode_cpp/tree/master/0115-distinct-subsequences) |
 | [0118-pascals-triangle](https://github.com/anujpurohit0501/Leetcode_cpp/tree/master/0118-pascals-triangle) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/anujpurohit0501/Leetcode_cpp/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0139-word-break](https://github.com/anujpurohit0501/Leetcode_cpp/tree/master/0139-word-break) |
 | [0152-maximum-product-subarray](https://github.com/anujpurohit0501/Leetcode_cpp/tree/master/0152-maximum-product-subarray) |
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/anujpurohit0501/Leetcode_cpp/tree/master/0188-best-time-to-buy-and-sell-stock-iv) |
